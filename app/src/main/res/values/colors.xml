@@ -1,0 +1,8 @@
+<resources>
+    <color name="ip_orange">#FF6A00</color>
+    <color name="ip_pink">#FF2D55</color>
+    <color name="ip_gradient_start">#FFF1E9</color>
+    <color name="ip_gradient_end">#FFE8F0</color>
+    <color name="ip_green">#2ECC71</color>
+    <color name="ip_dark">#0F1A2B</color>
+</resources>

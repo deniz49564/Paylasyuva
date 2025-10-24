@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">461048629431-8u0o99t1js1qf3vml3lg4p5ggta22f5h.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">461048629431</string>
+    <string name="google_api_key" translatable="false">AIzaSyDcqc0J9W_SUl2kkKUzsPX83LzF-NCwAmQ</string>
+    <string name="google_app_id" translatable="false">1:461048629431:android:b5104e812641a9881ce532</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDcqc0J9W_SUl2kkKUzsPX83LzF-NCwAmQ</string>
+    <string name="google_storage_bucket" translatable="false">paylasyuva.firebasestorage.app</string>
+    <string name="project_id" translatable="false">paylasyuva</string>
+</resources>
