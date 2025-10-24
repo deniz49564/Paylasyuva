@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "461048629431",
+    "project_id": "paylasyuva",
+    "storage_bucket": "paylasyuva.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:461048629431:android:b5104e812641a9881ce532",
+        "android_client_info": {
+          "package_name": "com.paylasyuva.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "461048629431-agvd4bm1mauvmcae062qsse1o8rn4o68.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.paylasyuva.app",
+            "certificate_hash": "14d0dd538197ff2f9d8f151ea302812f82eb4d9a"
+          }
+        },
+        {
+          "client_id": "461048629431-8u0o99t1js1qf3vml3lg4p5ggta22f5h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcqc0J9W_SUl2kkKUzsPX83LzF-NCwAmQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "461048629431-8u0o99t1js1qf3vml3lg4p5ggta22f5h.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

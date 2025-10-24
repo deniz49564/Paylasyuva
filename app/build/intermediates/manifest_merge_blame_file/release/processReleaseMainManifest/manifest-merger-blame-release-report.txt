@@ -1,0 +1,363 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.paylasyuva.app"
+4    android:versionCode="3"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:25:5-67
+11-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:25:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:26:5-79
+12-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:26:22-76
+13    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+13-->[com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\ASUS\caches\8.9\transforms\4843dc3082cba8b3d46a2aa35edd13b2\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:9:5-98
+13-->[com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\ASUS\caches\8.9\transforms\4843dc3082cba8b3d46a2aa35edd13b2\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:9:22-95
+14
+15    <permission
+15-->[androidx.core:core:1.13.1] C:\Users\ASUS\caches\8.9\transforms\4f31766b1e979bca27632469efcaa505\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+16        android:name="com.paylasyuva.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.13.1] C:\Users\ASUS\caches\8.9\transforms\4f31766b1e979bca27632469efcaa505\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.13.1] C:\Users\ASUS\caches\8.9\transforms\4f31766b1e979bca27632469efcaa505\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.paylasyuva.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.13.1] C:\Users\ASUS\caches\8.9\transforms\4f31766b1e979bca27632469efcaa505\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.13.1] C:\Users\ASUS\caches\8.9\transforms\4f31766b1e979bca27632469efcaa505\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->C:\Users\ASUS\Downloads\PaylasYuvaCompose_fix6_storage_upload\app\src\main\AndroidManifest.xml:2:5-12:19
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.13.1] C:\Users\ASUS\caches\8.9\transforms\4f31766b1e979bca27632469efcaa505\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+23        android:extractNativeLibs="false"
+24        android:icon="@mipmap/ic_launcher"
+24-->C:\Users\ASUS\Downloads\PaylasYuvaCompose_fix6_storage_upload\app\src\main\AndroidManifest.xml:4:9-43
+25        android:label="İhtiyaç Paylaş" >
+25-->C:\Users\ASUS\Downloads\PaylasYuvaCompose_fix6_storage_upload\app\src\main\AndroidManifest.xml:3:9-39
+26        <activity
+26-->C:\Users\ASUS\Downloads\PaylasYuvaCompose_fix6_storage_upload\app\src\main\AndroidManifest.xml:5:9-11:20
+27            android:name="com.paylasyuva.app.MainActivity"
+27-->C:\Users\ASUS\Downloads\PaylasYuvaCompose_fix6_storage_upload\app\src\main\AndroidManifest.xml:5:19-47
+28            android:exported="true" >
+28-->C:\Users\ASUS\Downloads\PaylasYuvaCompose_fix6_storage_upload\app\src\main\AndroidManifest.xml:6:13-36
+29            <intent-filter>
+29-->C:\Users\ASUS\Downloads\PaylasYuvaCompose_fix6_storage_upload\app\src\main\AndroidManifest.xml:7:13-10:29
+30                <action android:name="android.intent.action.MAIN" />
+30-->C:\Users\ASUS\Downloads\PaylasYuvaCompose_fix6_storage_upload\app\src\main\AndroidManifest.xml:8:17-68
+30-->C:\Users\ASUS\Downloads\PaylasYuvaCompose_fix6_storage_upload\app\src\main\AndroidManifest.xml:8:25-66
+31
+32                <category android:name="android.intent.category.LAUNCHER" />
+32-->C:\Users\ASUS\Downloads\PaylasYuvaCompose_fix6_storage_upload\app\src\main\AndroidManifest.xml:9:17-76
+32-->C:\Users\ASUS\Downloads\PaylasYuvaCompose_fix6_storage_upload\app\src\main\AndroidManifest.xml:9:27-74
+33            </intent-filter>
+34        </activity>
+35
+36        <service
+36-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\ASUS\caches\8.9\transforms\9cc8e86f6440cad80655757981ef4196\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:8:9-14:19
+37            android:name="com.google.firebase.components.ComponentDiscoveryService"
+37-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\ASUS\caches\8.9\transforms\9cc8e86f6440cad80655757981ef4196\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:9:13-84
+38            android:directBootAware="true"
+38-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\caches\8.9\transforms\08103b956ea6b78e1d919cb1bd4f993b\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+39            android:exported="false" >
+39-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\ASUS\caches\8.9\transforms\9cc8e86f6440cad80655757981ef4196\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:10:13-37
+40            <meta-data
+40-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\ASUS\caches\8.9\transforms\9cc8e86f6440cad80655757981ef4196\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:11:13-13:85
+41                android:name="com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar"
+41-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\ASUS\caches\8.9\transforms\9cc8e86f6440cad80655757981ef4196\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:12:17-119
+42                android:value="com.google.firebase.components.ComponentRegistrar" />
+42-->[com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\ASUS\caches\8.9\transforms\9cc8e86f6440cad80655757981ef4196\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:13:17-82
+43            <meta-data
+43-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:69:13-71:85
+44                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+44-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:70:17-109
+45                android:value="com.google.firebase.components.ComponentRegistrar" />
+45-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:71:17-82
+46            <meta-data
+46-->[com.google.firebase:firebase-storage-ktx:21.0.0] C:\Users\ASUS\caches\8.9\transforms\19aa17438346e6317437e1df3d9b7129\transformed\jetified-firebase-storage-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+47                android:name="com.google.firebase.components:com.google.firebase.storage.ktx.FirebaseStorageLegacyRegistrar"
+47-->[com.google.firebase:firebase-storage-ktx:21.0.0] C:\Users\ASUS\caches\8.9\transforms\19aa17438346e6317437e1df3d9b7129\transformed\jetified-firebase-storage-ktx-21.0.0\AndroidManifest.xml:13:17-125
+48                android:value="com.google.firebase.components.ComponentRegistrar" />
+48-->[com.google.firebase:firebase-storage-ktx:21.0.0] C:\Users\ASUS\caches\8.9\transforms\19aa17438346e6317437e1df3d9b7129\transformed\jetified-firebase-storage-ktx-21.0.0\AndroidManifest.xml:14:17-82
+49            <meta-data
+49-->[com.google.firebase:firebase-storage:21.0.0] C:\Users\ASUS\caches\8.9\transforms\62e90899af462b34f0e09223937e381c\transformed\jetified-firebase-storage-21.0.0\AndroidManifest.xml:30:13-32:85
+50                android:name="com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar"
+50-->[com.google.firebase:firebase-storage:21.0.0] C:\Users\ASUS\caches\8.9\transforms\62e90899af462b34f0e09223937e381c\transformed\jetified-firebase-storage-21.0.0\AndroidManifest.xml:31:17-118
+51                android:value="com.google.firebase.components.ComponentRegistrar" />
+51-->[com.google.firebase:firebase-storage:21.0.0] C:\Users\ASUS\caches\8.9\transforms\62e90899af462b34f0e09223937e381c\transformed\jetified-firebase-storage-21.0.0\AndroidManifest.xml:32:17-82
+52            <meta-data
+52-->[com.google.firebase:firebase-storage:21.0.0] C:\Users\ASUS\caches\8.9\transforms\62e90899af462b34f0e09223937e381c\transformed\jetified-firebase-storage-21.0.0\AndroidManifest.xml:33:13-35:85
+53                android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar"
+53-->[com.google.firebase:firebase-storage:21.0.0] C:\Users\ASUS\caches\8.9\transforms\62e90899af462b34f0e09223937e381c\transformed\jetified-firebase-storage-21.0.0\AndroidManifest.xml:34:17-107
+54                android:value="com.google.firebase.components.ComponentRegistrar" />
+54-->[com.google.firebase:firebase-storage:21.0.0] C:\Users\ASUS\caches\8.9\transforms\62e90899af462b34f0e09223937e381c\transformed\jetified-firebase-storage-21.0.0\AndroidManifest.xml:35:17-82
+55            <meta-data
+55-->[com.google.firebase:firebase-firestore-ktx:25.1.0] C:\Users\ASUS\caches\8.9\transforms\241bfe5a3ac80356da7e4c11b9c78b19\transformed\jetified-firebase-firestore-ktx-25.1.0\AndroidManifest.xml:12:13-14:85
+56                android:name="com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreLegacyRegistrar"
+56-->[com.google.firebase:firebase-firestore-ktx:25.1.0] C:\Users\ASUS\caches\8.9\transforms\241bfe5a3ac80356da7e4c11b9c78b19\transformed\jetified-firebase-firestore-ktx-25.1.0\AndroidManifest.xml:13:17-129
+57                android:value="com.google.firebase.components.ComponentRegistrar" />
+57-->[com.google.firebase:firebase-firestore-ktx:25.1.0] C:\Users\ASUS\caches\8.9\transforms\241bfe5a3ac80356da7e4c11b9c78b19\transformed\jetified-firebase-firestore-ktx-25.1.0\AndroidManifest.xml:14:17-82
+58            <meta-data
+58-->[com.google.firebase:firebase-firestore:25.1.0] C:\Users\ASUS\caches\8.9\transforms\6ea10dc5b1b8b3aebcc1395fb34c5e6b\transformed\jetified-firebase-firestore-25.1.0\AndroidManifest.xml:17:13-19:85
+59                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+59-->[com.google.firebase:firebase-firestore:25.1.0] C:\Users\ASUS\caches\8.9\transforms\6ea10dc5b1b8b3aebcc1395fb34c5e6b\transformed\jetified-firebase-firestore-25.1.0\AndroidManifest.xml:18:17-122
+60                android:value="com.google.firebase.components.ComponentRegistrar" />
+60-->[com.google.firebase:firebase-firestore:25.1.0] C:\Users\ASUS\caches\8.9\transforms\6ea10dc5b1b8b3aebcc1395fb34c5e6b\transformed\jetified-firebase-firestore-25.1.0\AndroidManifest.xml:19:17-82
+61            <meta-data
+61-->[com.google.firebase:firebase-firestore:25.1.0] C:\Users\ASUS\caches\8.9\transforms\6ea10dc5b1b8b3aebcc1395fb34c5e6b\transformed\jetified-firebase-firestore-25.1.0\AndroidManifest.xml:20:13-22:85
+62                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+62-->[com.google.firebase:firebase-firestore:25.1.0] C:\Users\ASUS\caches\8.9\transforms\6ea10dc5b1b8b3aebcc1395fb34c5e6b\transformed\jetified-firebase-firestore-25.1.0\AndroidManifest.xml:21:17-111
+63                android:value="com.google.firebase.components.ComponentRegistrar" />
+63-->[com.google.firebase:firebase-firestore:25.1.0] C:\Users\ASUS\caches\8.9\transforms\6ea10dc5b1b8b3aebcc1395fb34c5e6b\transformed\jetified-firebase-firestore-25.1.0\AndroidManifest.xml:22:17-82
+64            <meta-data
+64-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ASUS\caches\8.9\transforms\64d58b9c680aed92c98cce210dd27f99\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:25:13-27:85
+65                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+65-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ASUS\caches\8.9\transforms\64d58b9c680aed92c98cce210dd27f99\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:26:17-120
+66                android:value="com.google.firebase.components.ComponentRegistrar" />
+66-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ASUS\caches\8.9\transforms\64d58b9c680aed92c98cce210dd27f99\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:27:17-82
+67            <meta-data
+67-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ASUS\caches\8.9\transforms\64d58b9c680aed92c98cce210dd27f99\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:28:13-30:85
+68                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+68-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ASUS\caches\8.9\transforms\64d58b9c680aed92c98cce210dd27f99\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:29:17-117
+69                android:value="com.google.firebase.components.ComponentRegistrar" />
+69-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ASUS\caches\8.9\transforms\64d58b9c680aed92c98cce210dd27f99\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:30:17-82
+70            <meta-data
+70-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ASUS\caches\8.9\transforms\889f17be513444ccb9541aca2209c534\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+71                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+71-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ASUS\caches\8.9\transforms\889f17be513444ccb9541aca2209c534\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+72                android:value="com.google.firebase.components.ComponentRegistrar" />
+72-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ASUS\caches\8.9\transforms\889f17be513444ccb9541aca2209c534\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+73            <meta-data
+73-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\caches\8.9\transforms\08103b956ea6b78e1d919cb1bd4f993b\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+74                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+74-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\caches\8.9\transforms\08103b956ea6b78e1d919cb1bd4f993b\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+75                android:value="com.google.firebase.components.ComponentRegistrar" />
+75-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\caches\8.9\transforms\08103b956ea6b78e1d919cb1bd4f993b\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+76        </service>
+77
+78        <activity
+78-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:29:9-46:20
+79            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+79-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:30:13-80
+80            android:excludeFromRecents="true"
+80-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:31:13-46
+81            android:exported="true"
+81-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:32:13-36
+82            android:launchMode="singleTask"
+82-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:33:13-44
+83            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+83-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:34:13-72
+84            <intent-filter>
+84-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:35:13-45:29
+85                <action android:name="android.intent.action.VIEW" />
+85-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:36:17-69
+85-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:36:25-66
+86
+87                <category android:name="android.intent.category.DEFAULT" />
+87-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:38:17-76
+87-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:38:27-73
+88                <category android:name="android.intent.category.BROWSABLE" />
+88-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:39:17-78
+88-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:39:27-75
+89
+90                <data
+90-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:41:17-44:51
+91                    android:host="firebase.auth"
+91-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:42:21-49
+92                    android:path="/"
+92-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:43:21-37
+93                    android:scheme="genericidp" />
+93-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:44:21-48
+94            </intent-filter>
+95        </activity>
+96        <activity
+96-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:47:9-64:20
+97            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+97-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:48:13-79
+98            android:excludeFromRecents="true"
+98-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:49:13-46
+99            android:exported="true"
+99-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:50:13-36
+100            android:launchMode="singleTask"
+100-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:51:13-44
+101            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+101-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:52:13-72
+102            <intent-filter>
+102-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:53:13-63:29
+103                <action android:name="android.intent.action.VIEW" />
+103-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:36:17-69
+103-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:36:25-66
+104
+105                <category android:name="android.intent.category.DEFAULT" />
+105-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:38:17-76
+105-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:38:27-73
+106                <category android:name="android.intent.category.BROWSABLE" />
+106-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:39:17-78
+106-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:39:27-75
+107
+108                <data
+108-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:41:17-44:51
+109                    android:host="firebase.auth"
+109-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:42:21-49
+110                    android:path="/"
+110-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:43:21-37
+111                    android:scheme="recaptcha" />
+111-->[com.google.firebase:firebase-auth:23.0.0] C:\Users\ASUS\caches\8.9\transforms\4056b7046744172bc02b83b6db6a0a97\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:44:21-48
+112            </intent-filter>
+113        </activity>
+114
+115        <service
+115-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+116            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+116-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+117            android:enabled="true"
+117-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+118            android:exported="false" >
+118-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+119            <meta-data
+119-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+120                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+120-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+121                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+121-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+122        </service>
+123
+124        <activity
+124-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+125            android:name="androidx.credentials.playservices.HiddenActivity"
+125-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+126            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+126-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+127            android:enabled="true"
+127-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+128            android:exported="false"
+128-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+129            android:fitsSystemWindows="true"
+129-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+130            android:theme="@style/Theme.Hidden" >
+130-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ASUS\caches\8.9\transforms\f8b1fa57193b4190195126298ed45830\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+131        </activity>
+132        <activity
+132-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\caches\8.9\transforms\d765376eaf39ddbb6249a01f4a6bd44f\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:23:9-27:75
+133            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+133-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\caches\8.9\transforms\d765376eaf39ddbb6249a01f4a6bd44f\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:24:13-93
+134            android:excludeFromRecents="true"
+134-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\caches\8.9\transforms\d765376eaf39ddbb6249a01f4a6bd44f\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:25:13-46
+135            android:exported="false"
+135-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\caches\8.9\transforms\d765376eaf39ddbb6249a01f4a6bd44f\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:26:13-37
+136            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+136-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\caches\8.9\transforms\d765376eaf39ddbb6249a01f4a6bd44f\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:27:13-72
+137        <!--
+138            Service handling Google Sign-In user revocation. For apps that do not integrate with
+139            Google Sign-In, this service will never be started.
+140        -->
+141        <service
+141-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\caches\8.9\transforms\d765376eaf39ddbb6249a01f4a6bd44f\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:33:9-37:51
+142            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+142-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\caches\8.9\transforms\d765376eaf39ddbb6249a01f4a6bd44f\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:34:13-89
+143            android:exported="true"
+143-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\caches\8.9\transforms\d765376eaf39ddbb6249a01f4a6bd44f\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:35:13-36
+144            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+144-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\caches\8.9\transforms\d765376eaf39ddbb6249a01f4a6bd44f\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:36:13-107
+145            android:visibleToInstantApps="true" />
+145-->[com.google.android.gms:play-services-auth:21.2.0] C:\Users\ASUS\caches\8.9\transforms\d765376eaf39ddbb6249a01f4a6bd44f\transformed\jetified-play-services-auth-21.2.0\AndroidManifest.xml:37:13-48
+146
+147        <activity
+147-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\ASUS\caches\8.9\transforms\be89ee12c9f1abc592fb463c0303b36f\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:20:9-22:45
+148            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+148-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\ASUS\caches\8.9\transforms\be89ee12c9f1abc592fb463c0303b36f\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:20:19-85
+149            android:exported="false"
+149-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\ASUS\caches\8.9\transforms\be89ee12c9f1abc592fb463c0303b36f\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:22:19-43
+150            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+150-->[com.google.android.gms:play-services-base:18.3.0] C:\Users\ASUS\caches\8.9\transforms\be89ee12c9f1abc592fb463c0303b36f\transformed\jetified-play-services-base-18.3.0\AndroidManifest.xml:21:19-78
+151
+152        <provider
+152-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\caches\8.9\transforms\08103b956ea6b78e1d919cb1bd4f993b\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+153            android:name="com.google.firebase.provider.FirebaseInitProvider"
+153-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\caches\8.9\transforms\08103b956ea6b78e1d919cb1bd4f993b\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+154            android:authorities="com.paylasyuva.app.firebaseinitprovider"
+154-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\caches\8.9\transforms\08103b956ea6b78e1d919cb1bd4f993b\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+155            android:directBootAware="true"
+155-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\caches\8.9\transforms\08103b956ea6b78e1d919cb1bd4f993b\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+156            android:exported="false"
+156-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\caches\8.9\transforms\08103b956ea6b78e1d919cb1bd4f993b\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+157            android:initOrder="100" />
+157-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ASUS\caches\8.9\transforms\08103b956ea6b78e1d919cb1bd4f993b\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+158        <provider
+158-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\caches\8.9\transforms\dea8ae3dff535b0826fa07216f02de7e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+159            android:name="androidx.startup.InitializationProvider"
+159-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\caches\8.9\transforms\dea8ae3dff535b0826fa07216f02de7e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+160            android:authorities="com.paylasyuva.app.androidx-startup"
+160-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\caches\8.9\transforms\dea8ae3dff535b0826fa07216f02de7e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+161            android:exported="false" >
+161-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\caches\8.9\transforms\dea8ae3dff535b0826fa07216f02de7e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+162            <meta-data
+162-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\caches\8.9\transforms\dea8ae3dff535b0826fa07216f02de7e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+163                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+163-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\caches\8.9\transforms\dea8ae3dff535b0826fa07216f02de7e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+164                android:value="androidx.startup" />
+164-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ASUS\caches\8.9\transforms\dea8ae3dff535b0826fa07216f02de7e\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+165            <meta-data
+165-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\ASUS\caches\8.9\transforms\000af8253e89d7af91b99d9ed11d33dd\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:29:13-31:52
+166                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+166-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\ASUS\caches\8.9\transforms\000af8253e89d7af91b99d9ed11d33dd\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:30:17-78
+167                android:value="androidx.startup" />
+167-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\ASUS\caches\8.9\transforms\000af8253e89d7af91b99d9ed11d33dd\transformed\jetified-lifecycle-process-2.8.3\AndroidManifest.xml:31:17-49
+168            <meta-data
+168-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+169                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+169-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+170                android:value="androidx.startup" />
+170-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+171        </provider>
+172
+173        <meta-data
+173-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\ASUS\caches\8.9\transforms\2e18523b23388113a7857e2cb4445627\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+174            android:name="com.google.android.gms.version"
+174-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\ASUS\caches\8.9\transforms\2e18523b23388113a7857e2cb4445627\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+175            android:value="@integer/google_play_services_version" />
+175-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\ASUS\caches\8.9\transforms\2e18523b23388113a7857e2cb4445627\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+176
+177        <receiver
+177-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+178            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+178-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+179            android:directBootAware="false"
+179-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+180            android:enabled="true"
+180-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+181            android:exported="true"
+181-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+182            android:permission="android.permission.DUMP" >
+182-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+183            <intent-filter>
+183-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+184                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+184-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+184-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+185            </intent-filter>
+186            <intent-filter>
+186-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+187                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+187-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+187-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+188            </intent-filter>
+189            <intent-filter>
+189-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+190                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+190-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+190-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+191            </intent-filter>
+192            <intent-filter>
+192-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+193                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+193-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+193-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\ASUS\caches\8.9\transforms\007e923b2daa1154e36497da20594ec6\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+194            </intent-filter>
+195        </receiver>
+196    </application>
+197
+198</manifest>
